@@ -12,3 +12,4 @@ public class Main {
         // À faire : charger le domaine (ChargeurDomaine), l'état (DepotEtat), puis lancer VueConsole.
     }
 }
+//michka c le goat
