@@ -1,0 +1,11 @@
+=== Situation actuelle ===
+Point            Flot max (p/h)   Goulots (coupe minimale)
+Sommet nord      3600             TSD Nord 1, TSF Nord 2
+Sommet sud       800              TK Sud
+Cuvette          4400             TSD Nord 1, TSF Nord 2, TK Sud
+Refuge isolé     0                
+Criticité (nombre de points dont la remontée limite l'accès) :
+  TSD Nord 1         2
+  TSF Nord 2         2
+  TK Sud             2
+

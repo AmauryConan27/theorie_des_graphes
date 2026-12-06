@@ -1,0 +1,20 @@
+# Compilation
+target/
+out/
+bin/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Fichiers d'état produits à l'exécution (garder seulement les exemples de donnees/)
+/etat_*.txt

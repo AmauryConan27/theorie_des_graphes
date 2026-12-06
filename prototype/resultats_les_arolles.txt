@@ -1,0 +1,33 @@
+=== Situation actuelle ===
+Point            Flot max (p/h)   Goulots (coupe minimale)
+Col des Crêtes   1800             TC de l'Aiguille
+Plan du Lac      2700             TC de l'Aiguille, TK du Plan
+Crête du Lac     2400             TSD du Lac
+La Bergerie      2400             TSD du Lac
+Criticité (nombre de points dont la remontée limite l'accès) :
+  TC de l'Aiguille   2
+  TK du Plan         1
+  TSD du Lac         2
+
+=== Stratégie : TK du Plan à 1800 p/h ===
+Point            Flot max (p/h)   Goulots (coupe minimale)
+Col des Crêtes   1800             TC de l'Aiguille
+Plan du Lac      3600             TC de l'Aiguille, TK du Plan
+Crête du Lac     2400             TSD du Lac
+La Bergerie      2400             TSD du Lac
+Criticité (nombre de points dont la remontée limite l'accès) :
+  TC de l'Aiguille   2
+  TK du Plan         1
+  TSD du Lac         2
+
+=== Stratégie : TSD du Lac à 3000 p/h ===
+Point            Flot max (p/h)   Goulots (coupe minimale)
+Col des Crêtes   1800             TC de l'Aiguille
+Plan du Lac      2700             TC de l'Aiguille, TK du Plan
+Crête du Lac     2700             TC de l'Aiguille, TK du Plan
+La Bergerie      2700             TC de l'Aiguille, TK du Plan
+Criticité (nombre de points dont la remontée limite l'accès) :
+  TC de l'Aiguille   4
+  TK du Plan         3
+  TSD du Lac         0
+

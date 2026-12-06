@@ -1,0 +1,30 @@
+# SnowRide - domaine "Cas limites" : construit pour provoquer les situations particulières du livrable 1
+DOMAINE;Cas limites
+SECTEUR;BAS;Bas
+SECTEUR;HAUT;Haut
+SECTEUR;ISOLE;Isolé
+POINT;F1;Front de neige est;1500;BAS;O
+POINT;F2;Front de neige ouest;1480;BAS;O
+POINT;H1;Sommet nord;2200;HAUT;N
+POINT;H2;Sommet sud;2100;HAUT;N
+POINT;X1;Cuvette;1900;HAUT;N
+POINT;Z1;Refuge isolé;2000;ISOLE;N
+# Deux remontées parallèles F1 -> H1 (arcs multiples), un téléski seul vers H2 (cas snowboard)
+REMONTEE;R_NORD1;TSD Nord 1;TSD;F1;H1;1500;6;2400;N
+REMONTEE;R_NORD2;TSF Nord 2;TSF;F1;H1;1500;12;1200;N
+REMONTEE;R_SUD;TK Sud;TELESKI;F2;H2;1200;7;800;N
+# Seule sortie de la cuvette : une noire (cas « aucun itinéraire pour un débutant »)
+PISTE;P_NORD;Nord;BLEUE;DAMEE
+TRONCON;P_NORD;1;H1;X1;900
+TRONCON;P_NORD;2;X1;F1;1600
+PISTE;P_SUD;Sud;ROUGE;DAMEE
+TRONCON;P_SUD;1;H2;X1;800
+PISTE;P_MUR;Le Mur;NOIRE;BOSSES
+TRONCON;P_MUR;1;X1;F2;1500
+# Liaison en faux plat qui remonte légèrement (avertissement E07)
+PISTE;P_LIAISON;Liaison des fronts;VERTE;LIAISON
+TRONCON;P_LIAISON;1;F2;F1;400
+# Z1 n'a aucun arc : point isolé (avertissement E08)
+INFRA;I_REFUGE;Refuge;RESTAURANT;Z1
+BORNE;B1;F1
+BORNE;B2;X1

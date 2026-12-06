@@ -1,0 +1,5 @@
+# ETAT;element;OUVERT|FERME;motif;horodatage;gestionnaire
+ETAT;R_LAC;FERME;PANNE;2026-11-29T10:47;gest.pistes
+ETAT;P_MELEZES;FERME;ENNEIGEMENT_INSUFFISANT;2026-11-29T08:30;gest.pistes
+# ATTENTE;remontee;minutes
+ATTENTE;R_AIGUILLE;4
