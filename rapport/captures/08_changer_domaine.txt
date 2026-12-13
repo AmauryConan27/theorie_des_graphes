@@ -1,0 +1,53 @@
+SnowRide - chargement du domaine : donnees/les_arolles.txt
+Domaine « Les Arolles » chargé : 4 secteurs, 5 points, 7 pistes, 3 remontées, 4 service(s), 2 borne(s) ; aucun élément fermé.
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 2
+Identifiant : gest.pistes
+Mot de passe : *********
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 7
+Domaines disponibles dans donnees :
+  1. cas_limites.txt  (Cas limites)
+  2. egalite.txt  (Égalité)
+  3. grand_domaine.txt  (Grand domaine généré)
+  4. les_arolles.txt  (Les Arolles)
+  5. meribel_chaudanne.txt  (Méribel – secteur Chaudanne, Saulire, Tougnète)
+  0. Retour
+Votre choix (numéro, ou chemin d'un autre fichier) : 1
+Domaine « Cas limites » chargé : 3 secteurs, 6 points, 4 pistes, 3 remontées, 1 service(s), 2 borne(s) ; aucun élément fermé.
+  Avertissement E07 - cas_limites.txt, ligne 26 : Liaison des fronts monte de 1 480 à 1 500 m (faux plat ou erreur de saisie ?)
+  Avertissement E08 - cas_limites.txt : Refuge isolé inaccessible depuis le front de neige et sans sortie alors que tout est ouvert
+Le menu principal ne propose plus que les bornes du nouveau domaine ; l'état de l'ancien reste dans son fichier.
+
+=== SnowRide | Menu principal | domaine chargé : Cas limites ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 1
+Choix de la borne :
+  1. B1 Front de neige est
+  2. B2 Cuvette
+  0. Retour
+Votre choix : 0
+
+=== SnowRide | Menu principal | domaine chargé : Cas limites ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.

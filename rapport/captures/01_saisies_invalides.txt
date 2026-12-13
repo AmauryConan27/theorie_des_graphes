@@ -1,0 +1,13 @@
+SnowRide - chargement du domaine : donnees/les_arolles.txt
+Domaine « Les Arolles » chargé : 4 secteurs, 5 points, 7 pistes, 3 remontées, 4 service(s), 2 borne(s) ; aucun élément fermé.
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : abc
+Saisie non numérique : saisissez un nombre de 0 à 2.
+Votre choix : 99
+Choix hors limites : saisissez un nombre de 0 à 2.
+Votre choix : 0
+Au revoir.

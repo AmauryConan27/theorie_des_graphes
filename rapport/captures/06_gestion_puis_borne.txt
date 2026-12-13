@@ -1,0 +1,312 @@
+SnowRide - chargement du domaine : donnees/les_arolles.txt
+Domaine « Les Arolles » chargé : 4 secteurs, 5 points, 7 pistes, 3 remontées, 4 service(s), 2 borne(s) ; aucun élément fermé.
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 2
+Identifiant : gest.pistes
+Mot de passe : *
+Identifiant ou mot de passe incorrect (2 essai(s) restant(s)).
+Identifiant : gest.pistes
+Mot de passe : *
+Identifiant ou mot de passe incorrect (1 essai(s) restant(s)).
+Identifiant : gest.pistes
+Mot de passe : *
+Identifiant ou mot de passe incorrect. Trois essais manqués : retour au menu principal.
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 2
+Identifiant : gest.pistes
+Mot de passe : *********
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 3
+Remontée à ouvrir ou fermer : tsd
+  -> Remontée TSD du Lac (télésiège débrayable)
+Télésiège débrayable TSD du Lac
+  De Plan du Lac à Crête du Lac | 1300 m
+  Durée de montée : 5,0 min | attente : 0 min | débit : 2 400 p/h
+  Descente autorisée : non
+  État : ouvert
+  1. Fermer cette remontée
+  2. Saisir le temps d'attente estimé (actuel : 0 min)
+  0. Retour
+Votre choix : 1
+Motif :
+  1. vent
+  2. panne
+  3. maintenance
+  4. autre
+Votre choix : 2
+Conséquences de la fermeture de TSD du Lac :
+  Secteur Crête du Lac : inaccessible depuis le front de neige
+  Points devenus inaccessibles : Crête du Lac, La Bergerie
+  Points sans retour           : aucun
+  Débit maximal depuis les fronts de neige :
+    Crête du Lac                  2 400 p/h -> 0 p/h
+    La Bergerie                   2 400 p/h -> 0 p/h
+Confirmer la fermeture ? (o/N) : o
+TSD du Lac : fermé (panne). État enregistré. Toutes les bornes utilisent ce nouvel état.
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 2
+Piste à ouvrir ou fermer : mele
+  -> Piste Mélèzes (bleue)
+Piste Mélèzes
+  Niveau : bleue | type : damée
+  Longueur : 1700 m | dénivelé : 250 m
+  De Plan du Lac à Front de neige (1 tronçon(s))
+  État : ouvert
+Fermer « Mélèzes » ? (o/N) : o
+Motif :
+  1. météo
+  2. risque d'avalanche
+  3. enneigement insuffisant
+  4. damage
+  5. secours en cours
+  6. autre
+Votre choix : 3
+Conséquences de la fermeture de Mélèzes :
+  Points devenus inaccessibles : aucun
+  Points sans retour           : Plan du Lac, Crête du Lac, La Bergerie
+  !!! ALERTE : 3 point(s) n'auraient plus de retour vers le front de neige : Plan du Lac, Crête du Lac, La Bergerie !!!
+Confirmer EXPLICITEMENT la fermeture malgré l'alerte ? (o/N) : n
+Fermeture annulée ; aucune modification.
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 3
+Remontée à ouvrir ou fermer : aig
+  -> Remontée TC de l'Aiguille (télécabine)
+Télécabine TC de l'Aiguille
+  De Front de neige à Col des Crêtes | 2400 m
+  Durée de montée : 9,0 min | attente : 0 min | débit : 1 800 p/h
+  Descente autorisée : oui
+  État : ouvert
+  1. Fermer cette remontée
+  2. Saisir le temps d'attente estimé (actuel : 0 min)
+  0. Retour
+Votre choix : 2
+Attente en minutes (0 à 120) : 4
+Attente de TC de l'Aiguille : 4 min. État enregistré.
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 4
+Infrastructure à mettre à jour : bergerie
+  -> Restaurant : Restaurant La Bergerie (La Bergerie)
+Restaurant Restaurant La Bergerie (La Bergerie)
+  État : ouvert
+Fermer « Restaurant La Bergerie » ? (o/N) : o
+Restaurant La Bergerie : fermé. État enregistré. Toutes les bornes utilisent ce nouvel état.
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 9
+  13/12/2026 23:37  gest.pistes    TSD du Lac             FERMÉ    panne
+  13/12/2026 23:37  gest.pistes    Restaurant La Bergerie FERMÉ    
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 5
+Accessibilité depuis Front de neige (tous niveaux)
+  Front de neige               accessible     retour possible
+  Col des Crêtes               accessible     retour possible
+  Plan du Lac                  accessible     retour possible
+  Crête du Lac                 INACCESSIBLE   retour possible
+  La Bergerie                  INACCESSIBLE   retour possible
+  Secteur Station : accessible
+  Secteur Les Crêtes : accessible
+  Secteur Plan du Lac : accessible
+  Secteur Crête du Lac : inaccessible
+Par niveau d'usager (profil par défaut, à ski) :
+  débutant       inaccessibles : Crête du Lac, La Bergerie      sans retour : Col des Crêtes, Plan du Lac, Crête du Lac, La Bergerie
+  intermédiaire  inaccessibles : Crête du Lac, La Bergerie      sans retour : aucun
+  confirmé       inaccessibles : Crête du Lac, La Bergerie      sans retour : aucun
+  expert         inaccessibles : Crête du Lac, La Bergerie      sans retour : aucun
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 6
+Élément à fermer dans la simulation (vide pour lancer) : mele
+  -> Piste Mélèzes (bleue)
+Élément à fermer dans la simulation (vide pour lancer) : 
+Simulation (l'état réel n'est pas modifié) :
+Conséquences de la fermeture de Mélèzes :
+  Points devenus inaccessibles : aucun
+  Points sans retour           : Plan du Lac, Crête du Lac, La Bergerie
+  !!! ALERTE : 3 point(s) n'auraient plus de retour vers le front de neige : Plan du Lac, Crête du Lac, La Bergerie !!!
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 0
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 1
+Choix de la borne :
+  1. B1 Front de neige
+  2. B2 Col des Crêtes
+  0. Retour
+Votre choix : 1
+
+=== SnowRide | Borne B1 | Front de neige ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 2
+
+Destination (point, piste, remontée ou service) : bergerie
+  1. Point La Bergerie
+  2. Piste Bergerie (bleue)
+  3. Restaurant : Restaurant La Bergerie (La Bergerie)
+  0. nouvelle saisie
+Votre choix : 1
+Optimiser  1. la durée  2. la distance  3. le nombre de remontées  4. compromis durée / difficulté (EXT-1)  [1] : 1
+Ajouter une étape ou un élément à éviter ? (o/N) : n
+Itinéraire Front de neige -> Point La Bergerie (durée)
+La Bergerie est inaccessible à cause des fermetures.
+Élément(s) fermé(s) qui coupent l'accès :
+  - TSD du Lac (remontée) : panne
+
+=== SnowRide | Borne B1 | Front de neige ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 4
+
+Type de service :
+  1. salle hors-sac
+  2. sanitaires
+  3. restaurant
+  4. poste de secours
+  5. point information
+Votre choix : 3
+Aucun service « restaurant » n'est ouvert actuellement.
+  - Restaurant La Bergerie (La Bergerie) : fermé
+
+=== SnowRide | Borne B1 | Front de neige ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 2
+
+Destination (point, piste, remontée ou service) : cc
+  -> Point Col des Crêtes
+Optimiser  1. la durée  2. la distance  3. le nombre de remontées  4. compromis durée / difficulté (EXT-1)  [1] : 1
+Ajouter une étape ou un élément à éviter ? (o/N) : n
+Itinéraire Front de neige -> Point Col des Crêtes (durée)
+  #   Élément                  Type                  Niveau   Longueur      Durée
+  1   TC de l'Aiguille         télécabine            -          2,4 km   13,0 min (dont 4 d'attente)
+  Total : 13,0 min | 2,4 km dont 0,0 km de glisse | 1 remontée(s) | 0 descente(s) | 0 m de dénivelé | niveau max : aucune piste
+  État du domaine utilisé : 13/12/2026 23:37
+
+=== SnowRide | Borne B1 | Front de neige ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 0
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.

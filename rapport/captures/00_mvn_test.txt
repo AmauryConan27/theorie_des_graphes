@@ -1,0 +1,919 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< fr.ece.ing2:snowride >------------------------
+[INFO] Building SnowRide 0.1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ snowride ---
+[INFO] Deleting /home/michka/projets/theorie_des_graphes/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ snowride ---
+[INFO] skip non existing resourceDirectory /home/michka/projets/theorie_des_graphes/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ snowride ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 77 source files with javac [debug release 17] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ snowride ---
+[INFO] skip non existing resourceDirectory /home/michka/projets/theorie_des_graphes/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ snowride ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 13 source files with javac [debug release 17] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ snowride ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running snowride.graphe.GrapheTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.095 s -- in snowride.graphe.GrapheTest
+[INFO] Running snowride.controleur.ControleurTest
+R-18 : [accepter les téléskis (TK Sud)] ; R-19 : [accepter un niveau supérieur : pistes noires (Le Mur)]
+F-18 : PROFIL [Aucun itinéraire vers Front de neige avec votre profil (intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés).] ; proposition [descendre en remontée (TC de l'Aiguille)] : [TC de l'Aiguille (descente)] 9.00 min
+F-41 : Mélèzes : fermé (enneigement insuffisant). État enregistré.
+F-45 : ETAT;P_MELEZES;FERME;DAMAGE;2026-12-01T09:00;gest.pistes
+F-45 : ETAT;P_MELEZES;OUVERT;;2026-12-01T09:01;gest.pistes
+F-46 : Aucun service « restaurant » n'est ouvert actuellement.
+F-46 :   - Restaurant La Bergerie (La Bergerie) : fermé
+R-15 : [Conflit : « Edelweiss » est à la fois une étape obligatoire et un élément à éviter. Modifiez vos critères.]
+R-16 : Aucun élément n'est ouvert au départ de Col des Crêtes. Éléments fermés :
+R-16 :   - Chamois (piste) : risque d'avalanche
+R-16 :   - Les Marmottes (piste) : damage
+R-16 :   - TC de l'Aiguille (remontée) : vent
+R-17 : La Bergerie est inaccessible à cause des fermetures.
+R-17 : Élément(s) fermé(s) qui coupent l'accès :
+R-17 :   - TSD du Lac (remontée) : panne
+R-20 : [Aucun parcours possible en 10 min. Durée minimale nécessaire : 13 min.]
+R-24 : TSD du Lac : déjà fermé ; aucune modification.
+R-27 : Mélèzes : fermé (damage). ÉCHEC de l'écriture du fichier d'état (accès refusé à <dossier temporaire>/etat_les_arolles.txt) : la modification est gardée en mémoire et l'enregistrement sera retenté à la modification suivante.
+[INFO] Tests run: 39, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.236 s -- in snowride.controleur.ControleurTest
+[INFO] Running snowride.vue.VueTest
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 2
+Identifiant : gest.pistes
+Mot de passe : *********
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 8
+
+Capacité et goulots :
+  1. Analyser la situation actuelle (CU14)
+  2. Simuler une stratégie d'amélioration (CU15)
+  0. Retour
+Votre choix : 1
+Capacité actuelle
+  Point                           Débit max  Goulots (coupe minimale)
+  Col des Crêtes                  1 800 p/h  TC de l'Aiguille
+  Plan du Lac                     2 700 p/h  TC de l'Aiguille, TK du Plan
+  Crête du Lac                    2 400 p/h  TSD du Lac
+  La Bergerie                     2 400 p/h  TSD du Lac
+  Par secteur :
+    Station                        illimité
+    Les Crêtes                    1 800 p/h
+    Plan du Lac                   2 700 p/h
+    Crête du Lac                  2 400 p/h
+  Criticité (nombre de points limités par la remontée) :
+    TC de l'Aiguille           2
+    TSD du Lac                 2
+    TK du Plan                 1
+
+Capacité et goulots :
+  1. Analyser la situation actuelle (CU14)
+  2. Simuler une stratégie d'amélioration (CU15)
+  0. Retour
+Votre choix : 2
+Remontée à améliorer (vide pour lancer) : tsd
+  -> Remontée TSD du Lac (télésiège débrayable)
+Débit actuel : 2 400 p/h
+  1. Augmenter le débit ou remplacer l'appareil
+  2. Doubler (second appareil sur le même trajet)
+  0. Annuler
+Votre choix : 1
+Nouveau débit (p/h) : 3000
+Remontée à améliorer (vide pour lancer) : 
+Capacité avec le scénario « TSD du Lac à 3000 p/h »
+  Point                           Débit max  Goulots (coupe minimale)
+  Col des Crêtes                  1 800 p/h  TC de l'Aiguille
+  Plan du Lac                     2 700 p/h  TC de l'Aiguille, TK du Plan
+  Crête du Lac                    2 700 p/h  TC de l'Aiguille, TK du Plan
+  La Bergerie                     2 700 p/h  TC de l'Aiguille, TK du Plan
+  Par secteur :
+    Station                        illimité
+    Les Crêtes                    1 800 p/h
+    Plan du Lac                   2 700 p/h
+    Crête du Lac                  2 700 p/h
+  Criticité (nombre de points limités par la remontée) :
+    TC de l'Aiguille           4
+    TK du Plan                 3
+    TSD du Lac                 0
+Comparaison avec la situation actuelle :
+  Crête du Lac                    2 400 p/h -> 2 700 p/h
+  La Bergerie                     2 400 p/h -> 2 700 p/h
+
+Capacité et goulots :
+  1. Analyser la situation actuelle (CU14)
+  2. Simuler une stratégie d'amélioration (CU15)
+  0. Retour
+Votre choix : 0
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 0
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.
+
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 2
+Identifiant : gest.pistes
+Mot de passe : *********
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 7
+Domaines disponibles dans /tmp/junit1762425161305749199 :
+  1. cas_limites.txt  (Cas limites)
+  2. les_arolles.txt  (Les Arolles)
+  0. Retour
+Votre choix (numéro, ou chemin d'un autre fichier) : 1
+Domaine « Cas limites » chargé : 3 secteurs, 6 points, 4 pistes, 3 remontées, 1 service(s), 2 borne(s) ; aucun élément fermé.
+  Avertissement E07 - cas_limites.txt, ligne 26 : Liaison des fronts monte de 1 480 à 1 500 m (faux plat ou erreur de saisie ?)
+  Avertissement E08 - cas_limites.txt : Refuge isolé inaccessible depuis le front de neige et sans sortie alors que tout est ouvert
+Le menu principal ne propose plus que les bornes du nouveau domaine ; l'état de l'ancien reste dans son fichier.
+
+=== SnowRide | Menu principal | domaine chargé : Cas limites ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 1
+Choix de la borne :
+  1. B1 Front de neige est
+  2. B2 Cuvette
+  0. Retour
+Votre choix : 0
+
+=== SnowRide | Menu principal | domaine chargé : Cas limites ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.
+
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 1
+Choix de la borne :
+  1. B1 Front de neige
+  2. B2 Col des Crêtes
+  0. Retour
+Votre choix : 2
+
+=== SnowRide | Borne B2 | Col des Crêtes ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 2
+
+Destination (point, piste, remontée ou service) : xyz
+Aucune correspondance pour « xyz ». Nouvelle saisie.
+Destination (point, piste, remontée ou service) : mele
+  -> Piste Mélèzes (bleue)
+Optimiser  1. la durée  2. la distance  3. le nombre de remontées  4. compromis durée / difficulté (EXT-1)  [1] : 1
+Ajouter une étape ou un élément à éviter ? (o/N) : n
+Itinéraire Col des Crêtes -> Piste Mélèzes (bleue) (durée)
+  #   Élément                  Type                  Niveau   Longueur      Durée
+  1   Les Marmottes            piste                 bleue      2,1 km    8,4 min
+  Total : 8,4 min | 2,1 km dont 2,1 km de glisse | 0 remontée(s) | 1 descente(s) | 450 m de dénivelé | niveau max : bleue
+  État du domaine utilisé : 13/12/2026 23:37
+
+=== SnowRide | Borne B2 | Col des Crêtes ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 0
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.
+
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 1
+Choix de la borne :
+  1. B1 Front de neige
+  2. B2 Col des Crêtes
+  0. Retour
+Votre choix : 1
+
+=== SnowRide | Borne B1 | Front de neige ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 3
+
+Durée disponible en minutes : 0
+Durée refusée : 0 min. Durées acceptées : de 1 à 480 min (8 h).
+Durée disponible en minutes : -5
+Durée refusée : -5 min. Durées acceptées : de 1 à 480 min (8 h).
+Durée disponible en minutes : 500
+Durée refusée : 500 min. Durées acceptées : de 1 à 480 min (8 h).
+Durée disponible en minutes : 60
+Objectif  1. nombre de descentes  2. distance skiée  3. dénivelé descendu  [1] : 1
+Fin  1. retour au départ  2. point imposé  3. fin libre  [1] : 1
+Pistes variées (ne pas refaire une piste) ? (o/N) : n
+Parcours de glisse depuis Front de neige en 60 min au plus :
+  #   Élément                  Type                  Niveau   Longueur      Durée
+  1   TK du Plan               téléski               -          1,1 km    6,0 min
+  2   Mélèzes                  piste                 bleue      1,7 km    6,8 min
+  3   TK du Plan               téléski               -          1,1 km    6,0 min
+  4   Mélèzes                  piste                 bleue      1,7 km    6,8 min
+  5   TK du Plan               téléski               -          1,1 km    6,0 min
+  6   Mélèzes                  piste                 bleue      1,7 km    6,8 min
+  7   TK du Plan               téléski               -          1,1 km    6,0 min
+  8   Mélèzes                  piste                 bleue      1,7 km    6,8 min
+  Total : 51,2 min | 11,2 km dont 6,8 km de glisse | 4 remontée(s) | 4 descente(s) | 1000 m de dénivelé | niveau max : bleue
+  Objectif : nombre de descentes = 4 | durée planifiée (minutes entières) : 52 min
+  État du domaine utilisé : 13/12/2026 23:37
+
+=== SnowRide | Borne B1 | Front de neige ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 0
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.
+
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 2
+Identifiant : gest.pistes
+Mot de passe : *
+Identifiant ou mot de passe incorrect (2 essai(s) restant(s)).
+Identifiant : gest.pistes
+Mot de passe : *
+Identifiant ou mot de passe incorrect (1 essai(s) restant(s)).
+Identifiant : gest.pistes
+Mot de passe : *
+Identifiant ou mot de passe incorrect. Trois essais manqués : retour au menu principal.
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.
+
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 2
+Identifiant : gest.pistes
+Mot de passe : *********
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 2
+Piste à ouvrir ou fermer : mele
+  -> Piste Mélèzes (bleue)
+Piste Mélèzes
+  Niveau : bleue | type : damée
+  Longueur : 1700 m | dénivelé : 250 m
+  De Plan du Lac à Front de neige (1 tronçon(s))
+  État : ouvert
+Fermer « Mélèzes » ? (o/N) : o
+Motif :
+  1. météo
+  2. risque d'avalanche
+  3. enneigement insuffisant
+  4. damage
+  5. secours en cours
+  6. autre
+Votre choix : 3
+Conséquences de la fermeture de Mélèzes :
+  Points devenus inaccessibles : aucun
+  Points sans retour           : Plan du Lac, Crête du Lac, La Bergerie
+  !!! ALERTE : 3 point(s) n'auraient plus de retour vers le front de neige : Plan du Lac, Crête du Lac, La Bergerie !!!
+Confirmer EXPLICITEMENT la fermeture malgré l'alerte ? (o/N) : n
+Fermeture annulée ; aucune modification.
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 0
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.
+
+Domaines disponibles dans donnees :
+  1. cas_limites.txt  (Cas limites)
+  2. egalite.txt  (Égalité)
+  3. grand_domaine.txt  (Grand domaine généré)
+  4. les_arolles.txt  (Les Arolles)
+  5. meribel_chaudanne.txt  (Méribel – secteur Chaudanne, Saulire, Tougnète)
+  0. Quitter le programme
+Votre choix (numéro, ou chemin d'un autre fichier) : 4
+Domaine « Les Arolles » chargé : 4 secteurs, 5 points, 7 pistes, 3 remontées, 4 service(s), 2 borne(s) ; 2 élément(s) fermé(s).
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.
+
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 1
+Choix de la borne :
+  1. B1 Front de neige
+  2. B2 Col des Crêtes
+  0. Retour
+Votre choix : 2
+
+=== SnowRide | Borne B2 | Col des Crêtes ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 5
+
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Niveau
+  2. Type de glisse
+  3. Niveau maximal des pistes
+  4. Éviter les téléskis
+  5. Accepter de descendre en remontée
+  6. Exclure ou réintégrer un type de piste ou de remontée
+  0. Retour
+Votre choix : 1
+Niveau :
+  1. débutant
+  2. intermédiaire
+  3. confirmé
+  4. expert
+Votre choix : 4
+
+Profil : expert, ski, pistes jusqu'aux noires, téléskis acceptés
+  1. Niveau
+  2. Type de glisse
+  3. Niveau maximal des pistes
+  4. Éviter les téléskis
+  5. Accepter de descendre en remontée
+  6. Exclure ou réintégrer un type de piste ou de remontée
+  0. Retour
+Votre choix : 0
+
+=== SnowRide | Borne B2 | Col des Crêtes ===== état du domaine : 23:37 ===
+Profil : expert, ski, pistes jusqu'aux noires, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 2
+
+Destination (point, piste, remontée ou service) : front
+  1. Point Front de neige
+  2. Sanitaires : Sanitaires du front de neige (Front de neige)
+  0. nouvelle saisie
+Votre choix : 1
+Optimiser  1. la durée  2. la distance  3. le nombre de remontées  4. compromis durée / difficulté (EXT-1)  [1] : 4
+Ajouter une étape ou un élément à éviter ? (o/N) : n
+Itinéraires non dominés vers Point Front de neige (durée, difficulté, remontées) :
+  #        Durée Niveau max    Remontées  Éléments
+  1      6,2 min rouge                 0  Chamois
+  2      8,1 min bleue                 0  Les Marmottes → Mélèzes
+Minutes que vous acceptez de perdre pour éviter un niveau de difficulté [3] : 3
+Meilleur compromis (3 min par niveau) :
+  #   Élément                  Type                  Niveau   Longueur      Durée
+  1   Les Marmottes            piste                 bleue      2,1 km    4,5 min
+  2   Mélèzes                  piste                 bleue      1,7 km    3,6 min
+  Total : 8,1 min | 3,8 km dont 3,8 km de glisse | 0 remontée(s) | 1 descente(s) | 700 m de dénivelé | niveau max : bleue
+  État du domaine utilisé : 13/12/2026 23:37
+
+=== SnowRide | Borne B2 | Col des Crêtes ===== état du domaine : 23:37 ===
+Profil : expert, ski, pistes jusqu'aux noires, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 0
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.
+
+Chargement refusé :
+  ERREUR E01 - absent.txt : fichier absent ou illisible : <dossier temporaire>/absent.txt
+Domaines disponibles dans /tmp/junit17312905777355131576 :
+  1. cas_limites.txt  (Cas limites)
+  2. les_arolles.txt  (Les Arolles)
+  0. Quitter le programme
+Votre choix (numéro, ou chemin d'un autre fichier) : <dossier temporaire>/les_arolles.txt
+Domaine « Les Arolles » chargé : 4 secteurs, 5 points, 7 pistes, 3 remontées, 4 service(s), 2 borne(s) ; aucun élément fermé.
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.
+
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 1
+Choix de la borne :
+  1. B1 Front de neige
+  2. B2 Col des Crêtes
+  0. Retour
+Votre choix : 2
+
+=== SnowRide | Borne B2 | Col des Crêtes ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 2
+
+Destination (point, piste, remontée ou service) : bergerie
+  1. Point La Bergerie
+  2. Piste Bergerie (bleue)
+  3. Restaurant : Restaurant La Bergerie (La Bergerie)
+  0. nouvelle saisie
+Votre choix : 3
+Optimiser  1. la durée  2. la distance  3. le nombre de remontées  4. compromis durée / difficulté (EXT-1)  [1] : 1
+Ajouter une étape ou un élément à éviter ? (o/N) : n
+Itinéraire Col des Crêtes -> Restaurant : Restaurant La Bergerie (La Bergerie) (durée)
+  #   Élément                  Type                  Niveau   Longueur      Durée
+  1   Les Marmottes            piste                 bleue      2,1 km    8,4 min
+  2   TSD du Lac               télésiège débrayable  -          1,3 km    5,0 min
+  3   Edelweiss                piste                 verte      1,6 km    5,3 min
+  Total : 18,7 min | 5,0 km dont 3,7 km de glisse | 1 remontée(s) | 2 descente(s) | 680 m de dénivelé | niveau max : bleue
+  État du domaine utilisé : 13/12/2026 23:37
+
+=== SnowRide | Borne B2 | Col des Crêtes ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 0
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.
+
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 2
+Identifiant : gest.pistes
+Mot de passe : *********
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 2
+Piste à ouvrir ou fermer : marmottes
+  -> Piste Les Marmottes (bleue)
+Piste Les Marmottes
+  Niveau : bleue | type : damée
+  Longueur : 2100 m | dénivelé : 450 m
+  De Col des Crêtes à Plan du Lac (1 tronçon(s))
+  État : ouvert
+Fermer « Les Marmottes » ? (o/N) : o
+Motif :
+  1. météo
+  2. risque d'avalanche
+  3. enneigement insuffisant
+  4. damage
+  5. secours en cours
+  6. autre
+Votre choix : 4
+Conséquences de la fermeture de Les Marmottes :
+  Points devenus inaccessibles : aucun
+  Points sans retour           : aucun
+  Débit maximal depuis les fronts de neige :
+    Plan du Lac                   2 700 p/h -> 900 p/h
+    Crête du Lac                  2 400 p/h -> 900 p/h
+    La Bergerie                   2 400 p/h -> 900 p/h
+Confirmer la fermeture ? (o/N) : o
+Les Marmottes : fermé (damage). État enregistré. Toutes les bornes utilisent ce nouvel état.
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 0
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 1
+Choix de la borne :
+  1. B1 Front de neige
+  2. B2 Col des Crêtes
+  0. Retour
+Votre choix : 2
+
+=== SnowRide | Borne B2 | Col des Crêtes ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 2
+
+Destination (point, piste, remontée ou service) : front
+  1. Point Front de neige
+  2. Sanitaires : Sanitaires du front de neige (Front de neige)
+  0. nouvelle saisie
+Votre choix : 1
+Optimiser  1. la durée  2. la distance  3. le nombre de remontées  4. compromis durée / difficulté (EXT-1)  [1] : 1
+Ajouter une étape ou un élément à éviter ? (o/N) : n
+Itinéraire Col des Crêtes -> Point Front de neige (durée)
+Aucun itinéraire vers Front de neige avec votre profil (intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés).
+Proposition la moins coûteuse : descendre en remontée (TC de l'Aiguille)
+Que voulez-vous faire ?
+  1. Voir l'itinéraire assoupli : descendre en remontée (TC de l'Aiguille) (9,0 min)
+  2. Modifier la recherche
+  0. Retour
+Votre choix : 1
+Itinéraire assoupli (hors de votre profil, à vos risques) :
+  #   Élément                  Type                  Niveau   Longueur      Durée
+  1   TC de l'Aiguille (desce… télécabine            -          2,4 km    9,0 min
+  Total : 9,0 min | 2,4 km dont 0,0 km de glisse | 1 remontée(s) | 0 descente(s) | 0 m de dénivelé | niveau max : aucune piste
+  Hors profil : 1 élément(s)
+  État du domaine utilisé : 13/12/2026 23:37
+
+=== SnowRide | Borne B2 | Col des Crêtes ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 0
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.
+
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 2
+Identifiant : gest.pistes
+Mot de passe : *********
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 3
+Remontée à ouvrir ou fermer : tsd
+  -> Remontée TSD du Lac (télésiège débrayable)
+Télésiège débrayable TSD du Lac
+  De Plan du Lac à Crête du Lac | 1300 m
+  Durée de montée : 5,0 min | attente : 0 min | débit : 2 400 p/h
+  Descente autorisée : non
+  État : ouvert
+  1. Fermer cette remontée
+  2. Saisir le temps d'attente estimé (actuel : 0 min)
+  0. Retour
+Votre choix : 1
+Motif :
+  1. vent
+  2. panne
+  3. maintenance
+  4. autre
+Votre choix : 2
+Conséquences de la fermeture de TSD du Lac :
+  Secteur Crête du Lac : inaccessible depuis le front de neige
+  Points devenus inaccessibles : Crête du Lac, La Bergerie
+  Points sans retour           : aucun
+  Débit maximal depuis les fronts de neige :
+    Crête du Lac                  2 400 p/h -> 0 p/h
+    La Bergerie                   2 400 p/h -> 0 p/h
+Confirmer la fermeture ? (o/N) : o
+TSD du Lac : fermé (panne). État enregistré. Toutes les bornes utilisent ce nouvel état.
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 9
+  13/12/2026 23:37  gest.pistes    TSD du Lac             FERMÉ    panne
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 0
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.
+
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.128 s -- in snowride.vue.VueTest
+[INFO] Running snowride.performance.PerformanceTest
+P-01 : 200 points, 431 arcs ; 100 itinéraires (100 trouvés) ; moyenne 0,18 ms, maximum 1,41 ms (premier appel compris)
+P-02 : programmation dynamique, nombre de descentes, 240 min : 18,45 ms ; gain 22, 47 liaisons, 236 min
+P-02 : programmation dynamique, distance skiée, 240 min : 13,93 ms ; gain 55947, 40 liaisons, 239 min
+P-02 : programmation dynamique, dénivelé descendu, 240 min : 12,61 ms ; gain 12763, 42 liaisons, 240 min
+P-02 : heuristique « pistes variées », 240 min : 11,91 ms ; 11 descentes, 236 min
+P-03 : analyse complète (198 points + 5 secteurs, soit 203 flots maximaux) : 52,52 ms ; réseau n = 202, m = 433, n × m² = 3,79e+07 par flot
+P-04 : 41 points, 72 arcs ; 100 itinéraires (100 trouvés) ; moyenne 0,02 ms, maximum 0,08 ms (premier appel compris)
+P-04 : programmation dynamique, nombre de descentes, 240 min : 5,58 ms ; gain 28, 119 liaisons, 233 min
+P-04 : programmation dynamique, distance skiée, 240 min : 2,23 ms ; gain 49200, 80 liaisons, 240 min
+P-04 : programmation dynamique, dénivelé descendu, 240 min : 3,36 ms ; gain 12560, 80 liaisons, 240 min
+P-04 : heuristique « pistes variées », 240 min : 2,45 ms ; 3 descentes, 36 min
+B4 : 200 points, 431 arcs (25 remontées, 201 pistes) ; fortement connexe
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.201 s -- in snowride.performance.PerformanceTest
+[INFO] Running snowride.persistance.ChargeurDomaineTest
+Avertissement E07 - cas_limites.txt, ligne 26 : Liaison des fronts monte de 1 480 à 1 500 m (faux plat ou erreur de saisie ?)
+Avertissement E08 - cas_limites.txt : Refuge isolé inaccessible depuis le front de neige et sans sortie alors que tout est ouvert
+ERREUR E01 - inexistant.txt : fichier absent ou illisible : /home/michka/projets/theorie_des_graphes/donnees/inexistant.txt
+ERREUR E02 - err_E02_ligne_mal_formee.txt, ligne 14 : altitude non numérique : « mille neuf cents » ; format attendu : POINT;identifiant;nom;altitude_m;secteur;front_de_neige(O/N)
+ERREUR E03 - err_E03_identifiant_double.txt, ligne 50 : identifiant en double : point CC (lignes 13 et 50)
+ERREUR E04 - err_E04_reference_inconnue.txt, ligne 39 : point XX inconnu (référence citée par la ligne TRONCON)
+ERREUR E05 - err_E05_longueur_negative.txt, ligne 37 : longueur nulle ou négative : -1 400 m
+ERREUR E06 - err_E06_gare_amont_basse.txt, ligne 20 : TK du Plan : gare amont Front de neige (1 650 m) plus basse que la gare aval Plan du Lac (1 900 m)
+Avertissement E07 - meribel_chaudanne.txt, ligne 101 : Biche monte de 2 076 à 2 077 m (faux plat ou erreur de saisie ?)
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.033 s -- in snowride.persistance.ChargeurDomaineTest
+[INFO] Running snowride.persistance.DepotEtatTest
+Avertissement E09 - err_E09_etat_element_inconnu.txt, ligne 6 : ligne ignorée : élément inconnu du domaine : R_FANTOME
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 s -- in snowride.persistance.DepotEtatTest
+[INFO] Running snowride.algo.AccessibiliteTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in snowride.algo.AccessibiliteTest
+[INFO] Running snowride.algo.MulticritereTest
+EXT-1 Méribel Saulire -> Chaudanne : [Saulire Express 2 (descente), Saulire Express 1 (descente)] ; 10.30 min ; 3.7 km ; 2 remontée(s)
+EXT-1 Méribel Saulire -> Chaudanne : [Couloir Tournier (SAULIRE -> X_CHAMOIS_COULOIR_TOURNIER), Chamois (X_CHAMOIS_COULOIR_TOURNIER -> X_BICHE_BLANCHOT_CHAMOIS), Biche (X_BICHE_BLANCHOT_CHAMOIS -> X_BICHE_BLANCHOT), Blanchot (X_BICHE_BLANCHOT -> X_BLANCHOT_MARMOTTE), Marmotte (X_BLANCHOT_MARMOTTE -> X_MARMOTTE_RHODOS), Rhodos (X_MARMOTTE_RHODOS -> X_CHAMOIS_RHODOS), Rhodos 1 (descente)] ; 10.56 min ; 4.0 km ; 1 remontée(s)
+EXT-1 Méribel Saulire -> Chaudanne : [Couloir Tournier (SAULIRE -> X_CHAMOIS_COULOIR_TOURNIER), Chamois (X_CHAMOIS_COULOIR_TOURNIER -> X_BICHE_BLANCHOT_CHAMOIS), Biche (X_BICHE_BLANCHOT_CHAMOIS -> X_BICHE_BLANCHOT), Blanchot (X_BICHE_BLANCHOT -> X_BLANCHOT_MARMOTTE), Marmotte (X_BLANCHOT_MARMOTTE -> X_MARMOTTE_RHODOS), Rhodos (X_MARMOTTE_RHODOS -> X_CHAMOIS_RHODOS), Bourbon (X_BOURBON_RHODOS -> X_BOURBON), Tara (ADRET_BAS -> X_BOURBON_TARA), Bourbon (X_BOURBON_TARA -> X_BOURBON_DORON), Doron (X_BOURBON_DORON -> CHAUDANNE)] ; 10.70 min ; 4.6 km ; 0 remontée(s)
+EXT-1 Méribel Saulire -> Chaudanne : [Saulire Express 2 (descente), Blanchot (SE_INTER -> X_BICHE_BLANCHOT_CHAMOIS), Biche (X_BICHE_BLANCHOT_CHAMOIS -> X_BICHE_BLANCHOT), Blanchot (X_BICHE_BLANCHOT -> X_BLANCHOT_MARMOTTE), Marmotte (X_BLANCHOT_MARMOTTE -> X_MARMOTTE_RHODOS), Rhodos (X_MARMOTTE_RHODOS -> X_CHAMOIS_RHODOS), Bourbon (X_BOURBON_RHODOS -> X_BOURBON), Tara (ADRET_BAS -> X_BOURBON_TARA), Bourbon (X_BOURBON_TARA -> X_BOURBON_DORON), Doron (X_BOURBON_DORON -> CHAUDANNE)] ; 11.08 min ; 4.6 km ; 1 remontée(s)
+EXT-1 Méribel Saulire -> Chaudanne : [Combe de la Saulire (SAULIRE -> X_COMBE_DE_LA_SAULIRE_CREUX), Creux (X_COMBE_DE_LA_SAULIRE_CREUX -> X_CREUX_MARCASSIN), Marcassin (X_CREUX_MARCASSIN -> X_BICHE_MARCASSIN), Biche (X_BICHE_MARCASSIN -> X_BICHE_MAUDUIT), Mauduit (X_BICHE_MAUDUIT -> X_CHARDONNERET_MAUDUIT)] ; 11.60 min ; 4.9 km ; 0 remontée(s)
+EXT-1 front : [Chamois (CC -> FN)] ; 6.24 min ; 2.6 km ; 0 remontée(s)
+EXT-1 front : [Les Marmottes (CC -> PL), Mélèzes (PL -> FN)] ; 8.14 min ; 3.8 km ; 0 remontée(s)
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in snowride.algo.MulticritereTest
+[INFO] Running snowride.algo.CapaciteTest
+=== C-01 situation actuelle ===
+  Col des Crêtes     1800 p/h  goulots : [TC de l'Aiguille]
+  Plan du Lac        2700 p/h  goulots : [TK du Plan, TC de l'Aiguille]
+  Crête du Lac       2400 p/h  goulots : [TSD du Lac]
+  La Bergerie        2400 p/h  goulots : [TSD du Lac]
+  criticité TC de l'Aiguille   2
+  criticité TK du Plan         1
+  criticité TSD du Lac         2
+=== C-03 ===
+  Col des Crêtes     1800 p/h  goulots : [TC de l'Aiguille]
+  Plan du Lac        3600 p/h  goulots : [TK du Plan, TC de l'Aiguille]
+  Crête du Lac       2400 p/h  goulots : [TSD du Lac]
+  La Bergerie        2400 p/h  goulots : [TSD du Lac]
+  criticité TC de l'Aiguille   2
+  criticité TK du Plan         1
+  criticité TSD du Lac         2
+=== C-04 ===
+  Col des Crêtes     1800 p/h  goulots : [TC de l'Aiguille]
+  Plan du Lac        2700 p/h  goulots : [TK du Plan, TC de l'Aiguille]
+  Crête du Lac       2700 p/h  goulots : [TK du Plan, TC de l'Aiguille]
+  La Bergerie        2700 p/h  goulots : [TK du Plan, TC de l'Aiguille]
+  criticité TC de l'Aiguille   4
+  criticité TK du Plan         3
+  criticité TSD du Lac         0
+=== C-05 doublement ===
+  Col des Crêtes     1800 p/h  goulots : [TC de l'Aiguille]
+  Plan du Lac        2700 p/h  goulots : [TK du Plan, TC de l'Aiguille]
+  Crête du Lac       2700 p/h  goulots : [TK du Plan, TC de l'Aiguille]
+  La Bergerie        2700 p/h  goulots : [TK du Plan, TC de l'Aiguille]
+  criticité TC de l'Aiguille   4
+  criticité TK du Plan         3
+  criticité TSD du Lac         0
+=== C-06/C-07 cas limites ===
+  Sommet nord        3600 p/h  goulots : [TSF Nord 2, TSD Nord 1]
+  Sommet sud          800 p/h  goulots : [TK Sud]
+  Cuvette            4400 p/h  goulots : [TSF Nord 2, TSD Nord 1, TK Sud]
+  Refuge isolé          0 p/h  goulots : []
+  criticité TSD Nord 1         2
+  criticité TSF Nord 2         2
+  criticité TK Sud             2
+=== C-08 TSD du Lac fermé ===
+  Col des Crêtes     1800 p/h  goulots : [TC de l'Aiguille]
+  Plan du Lac        2700 p/h  goulots : [TK du Plan, TC de l'Aiguille]
+  Crête du Lac          0 p/h  goulots : []
+  La Bergerie           0 p/h  goulots : []
+  criticité TC de l'Aiguille   2
+  criticité TK du Plan         1
+  criticité TSD du Lac         0
+C-09 : théorème vérifié sur 48 analyses
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.056 s -- in snowride.algo.CapaciteTest
+[INFO] Running snowride.algo.ItineraireTest
+F-10 : [TK du Plan, TSD du Lac, Edelweiss (CL -> BG)] ; 16.33 min ; 4.0 km ; 2 remontée(s)
+F-11 : [TK du Plan, TSD du Lac, Bergerie (CL -> BG)] ; 16.60 min ; 3.8 km ; 2 remontée(s)
+F-12 : [TK du Plan, TSD du Lac, Bergerie (CL -> BG)] ; 16.60 min ; 3.8 km ; 2 remontée(s)
+F-13 intermédiaire : [Les Marmottes (CC -> PL), Mélèzes (PL -> FN)] ; 15.20 min ; 3.8 km ; 0 remontée(s)
+F-13 expert : [Chamois (CC -> FN)] ; 6.24 min ; 2.6 km ; 0 remontée(s)
+F-14 : [TC de l'Aiguille, Les Marmottes (CC -> PL), TSD du Lac, Edelweiss (CL -> BG)] ; 27.73 min ; 7.4 km ; 2 remontée(s)
+F-15 : [TC de l'Aiguille, Les Marmottes (CC -> PL), TSD du Lac, Edelweiss (CL -> BG)] ; 27.73 min ; 7.4 km ; 2 remontée(s)
+F-16 : [Les Marmottes (CC -> PL), TSD du Lac, Edelweiss (CL -> BG), Clairière (BG -> PL), Mélèzes (PL -> FN)] ; 29.53 min ; 7.9 km ; 1 remontée(s)
+F-19 : [TC de l'Aiguille (descente)] ; 9.00 min ; 2.4 km ; 1 remontée(s)
+F-25 : [Les Marmottes (CC -> PL), TSD du Lac, Edelweiss (CL -> BG)] ; 18.73 min ; 5.0 km ; 1 remontée(s)
+F-26 : [Clairière (BG -> PL), Mélèzes (PL -> FN), TC de l'Aiguille] ; 19.80 min ; 5.3 km ; 1 remontée(s)
+F-27 : [Mélèzes (PL -> FN)] ; 6.80 min ; 1.7 km ; 0 remontée(s)
+R-18 : [TK Sud] ; 7.00 min ; 1.2 km ; 1 remontée(s)
+R-19 : [Le Mur (X1 -> F2)] ; 10.00 min ; 1.5 km ; 0 remontée(s)
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.049 s -- in snowride.algo.ItineraireTest
+[INFO] Running snowride.algo.ParcoursTest
+F-30 : [TK du Plan, Mélèzes (PL -> FN), TK du Plan, Mélèzes (PL -> FN), TK du Plan, Mélèzes (PL -> FN), TK du Plan, Mélèzes (PL -> FN)] ; gain 4.0 ; 4 descente(s) ; 6800 m skiés ; 1000 m de dénivelé ; 52 min (arrondi), 51.20 min (réel)
+F-31 : [TK du Plan, Mélèzes (PL -> FN), TK du Plan, Mélèzes (PL -> FN)] ; gain 2.0 ; 2 descente(s) ; 3400 m skiés ; 500 m de dénivelé ; 26 min (arrondi), 25.60 min (réel)
+F-33 programmation dynamique : [TK du Plan, TSD du Lac, Edelweiss (CL -> BG), Clairière (BG -> PL), TSD du Lac, Edelweiss (CL -> BG), Clairière (BG -> PL), TSD du Lac, Edelweiss (CL -> BG), Clairière (BG -> PL), Mélèzes (PL -> FN)] ; gain 10100.0 ; 3 descente(s) ; 10100 m skiés ; 1390 m de dénivelé ; 58 min (arrondi), 55.80 min (réel)
+F-33 recherche exhaustive (351 parcours examinés) : [TK du Plan, TSD du Lac, Edelweiss (CL -> BG), Clairière (BG -> PL), TSD du Lac, Edelweiss (CL -> BG), Clairière (BG -> PL), TSD du Lac, Edelweiss (CL -> BG), Clairière (BG -> PL), Mélèzes (PL -> FN)] ; gain 10100.0 ; 3 descente(s) ; 10100 m skiés ; 1390 m de dénivelé ; 58 min (arrondi), 55.80 min (réel)
+F-34 heuristique : [TK du Plan, TSD du Lac, Bergerie (CL -> BG), Clairière (BG -> PL), Mélèzes (PL -> FN)] ; gain 1.0 ; 1 descente(s) ; 4300 m skiés ; 630 m de dénivelé ; 28 min (arrondi), 27.40 min (réel)
+F-34 recherche exhaustive (82 parcours examinés) : [TC de l'Aiguille, Les Marmottes (CC -> PL), TSD du Lac, Edelweiss (CL -> BG), Clairière (BG -> PL), Mélèzes (PL -> FN)] ; gain 2.0 ; 2 descente(s) ; 6600 m skiés ; 1080 m de dénivelé ; 40 min (arrondi), 38.53 min (réel)
+F-34 écart : 1.0 descente(s)
+F-35 : [TK du Plan, Mélèzes (PL -> FN)] ; gain 1.0 ; 1 descente(s) ; 1700 m skiés ; 250 m de dénivelé ; 13 min (arrondi), 12.80 min (réel)
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.038 s -- in snowride.algo.ParcoursTest
+[INFO] Running snowride.modele.ModeleTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in snowride.modele.ModeleTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 128, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.315 s
+[INFO] Finished at: 2026-12-13T23:37:32+01:00
+[INFO] ------------------------------------------------------------------------

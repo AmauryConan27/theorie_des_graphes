@@ -1,0 +1,269 @@
+SnowRide - chargement du domaine : donnees/les_arolles.txt
+Domaine « Les Arolles » chargé : 4 secteurs, 5 points, 7 pistes, 3 remontées, 4 service(s), 2 borne(s) ; aucun élément fermé.
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 1
+Choix de la borne :
+  1. B1 Front de neige
+  2. B2 Col des Crêtes
+  0. Retour
+Votre choix : 2
+
+=== SnowRide | Borne B2 | Col des Crêtes ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 4
+
+Type de service :
+  1. salle hors-sac
+  2. sanitaires
+  3. restaurant
+  4. poste de secours
+  5. point information
+Votre choix : 3
+Restaurant le plus proche : Restaurant La Bergerie (La Bergerie)
+  #   Élément                  Type                  Niveau   Longueur      Durée
+  1   Les Marmottes            piste                 bleue      2,1 km    8,4 min
+  2   TSD du Lac               télésiège débrayable  -          1,3 km    5,0 min
+  3   Edelweiss                piste                 verte      1,6 km    5,3 min
+  Total : 18,7 min | 5,0 km dont 3,7 km de glisse | 1 remontée(s) | 2 descente(s) | 680 m de dénivelé | niveau max : bleue
+  État du domaine utilisé : 13/12/2026 23:37
+
+=== SnowRide | Borne B2 | Col des Crêtes ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 2
+
+Destination (point, piste, remontée ou service) : front
+  1. Point Front de neige
+  2. Sanitaires : Sanitaires du front de neige (Front de neige)
+  0. nouvelle saisie
+Votre choix : 1
+Optimiser  1. la durée  2. la distance  3. le nombre de remontées  4. compromis durée / difficulté (EXT-1)  [1] : 1
+Ajouter une étape ou un élément à éviter ? (o/N) : n
+Itinéraire Col des Crêtes -> Point Front de neige (durée)
+  #   Élément                  Type                  Niveau   Longueur      Durée
+  1   Les Marmottes            piste                 bleue      2,1 km    8,4 min
+  2   Mélèzes                  piste                 bleue      1,7 km    6,8 min
+  Total : 15,2 min | 3,8 km dont 3,8 km de glisse | 0 remontée(s) | 1 descente(s) | 700 m de dénivelé | niveau max : bleue
+  État du domaine utilisé : 13/12/2026 23:37
+
+=== SnowRide | Borne B2 | Col des Crêtes ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 2
+
+Destination (point, piste, remontée ou service) : front
+  1. Point Front de neige
+  2. Sanitaires : Sanitaires du front de neige (Front de neige)
+  0. nouvelle saisie
+Votre choix : 1
+Optimiser  1. la durée  2. la distance  3. le nombre de remontées  4. compromis durée / difficulté (EXT-1)  [1] : 1
+Ajouter une étape ou un élément à éviter ? (o/N) : o
+Étape obligatoire (vide si aucune) : edel
+  -> Piste Edelweiss (verte)
+Piste ou remontée à éviter (vide pour terminer) : edel
+  -> Piste Edelweiss (verte)
+Piste ou remontée à éviter (vide pour terminer) : 
+Itinéraire Col des Crêtes -> Point Front de neige (durée)
+Conflit : « Edelweiss » est à la fois une étape obligatoire et un élément à éviter. Modifiez vos critères.
+Retour aux critères.
+Étape obligatoire (vide si aucune) : 
+Piste ou remontée à éviter (vide pour terminer) : 
+Itinéraire Col des Crêtes -> Point Front de neige (durée)
+  #   Élément                  Type                  Niveau   Longueur      Durée
+  1   Les Marmottes            piste                 bleue      2,1 km    8,4 min
+  2   Mélèzes                  piste                 bleue      1,7 km    6,8 min
+  Total : 15,2 min | 3,8 km dont 3,8 km de glisse | 0 remontée(s) | 1 descente(s) | 700 m de dénivelé | niveau max : bleue
+  État du domaine utilisé : 13/12/2026 23:37
+
+=== SnowRide | Borne B2 | Col des Crêtes ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 5
+
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Niveau
+  2. Type de glisse
+  3. Niveau maximal des pistes
+  4. Éviter les téléskis
+  5. Accepter de descendre en remontée
+  6. Exclure ou réintégrer un type de piste ou de remontée
+  0. Retour
+Votre choix : 1
+Niveau :
+  1. débutant
+  2. intermédiaire
+  3. confirmé
+  4. expert
+Votre choix : 1
+
+Profil : débutant, ski, pistes jusqu'aux vertes, téléskis acceptés
+  1. Niveau
+  2. Type de glisse
+  3. Niveau maximal des pistes
+  4. Éviter les téléskis
+  5. Accepter de descendre en remontée
+  6. Exclure ou réintégrer un type de piste ou de remontée
+  0. Retour
+Votre choix : 0
+
+=== SnowRide | Borne B2 | Col des Crêtes ===== état du domaine : 23:37 ===
+Profil : débutant, ski, pistes jusqu'aux vertes, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 2
+
+Destination (point, piste, remontée ou service) : front
+  1. Point Front de neige
+  2. Sanitaires : Sanitaires du front de neige (Front de neige)
+  0. nouvelle saisie
+Votre choix : 1
+Optimiser  1. la durée  2. la distance  3. le nombre de remontées  4. compromis durée / difficulté (EXT-1)  [1] : 1
+Ajouter une étape ou un élément à éviter ? (o/N) : n
+Itinéraire Col des Crêtes -> Point Front de neige (durée)
+Aucun itinéraire vers Front de neige avec votre profil (débutant, ski, pistes jusqu'aux vertes, téléskis acceptés).
+Proposition la moins coûteuse : descendre en remontée (TC de l'Aiguille)
+Que voulez-vous faire ?
+  1. Voir l'itinéraire assoupli : descendre en remontée (TC de l'Aiguille) (9,0 min)
+  2. Modifier la recherche
+  0. Retour
+Votre choix : 1
+Itinéraire assoupli (hors de votre profil, à vos risques) :
+  #   Élément                  Type                  Niveau   Longueur      Durée
+  1   TC de l'Aiguille (desce… télécabine            -          2,4 km    9,0 min
+  Total : 9,0 min | 2,4 km dont 0,0 km de glisse | 1 remontée(s) | 0 descente(s) | 0 m de dénivelé | niveau max : aucune piste
+  Hors profil : 1 élément(s)
+  État du domaine utilisé : 13/12/2026 23:37
+
+=== SnowRide | Borne B2 | Col des Crêtes ===== état du domaine : 23:37 ===
+Profil : débutant, ski, pistes jusqu'aux vertes, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 5
+
+Profil : débutant, ski, pistes jusqu'aux vertes, téléskis acceptés
+  1. Niveau
+  2. Type de glisse
+  3. Niveau maximal des pistes
+  4. Éviter les téléskis
+  5. Accepter de descendre en remontée
+  6. Exclure ou réintégrer un type de piste ou de remontée
+  0. Retour
+Votre choix : 1
+Niveau :
+  1. débutant
+  2. intermédiaire
+  3. confirmé
+  4. expert
+Votre choix : 4
+
+Profil : expert, ski, pistes jusqu'aux noires, téléskis acceptés
+  1. Niveau
+  2. Type de glisse
+  3. Niveau maximal des pistes
+  4. Éviter les téléskis
+  5. Accepter de descendre en remontée
+  6. Exclure ou réintégrer un type de piste ou de remontée
+  0. Retour
+Votre choix : 0
+
+=== SnowRide | Borne B2 | Col des Crêtes ===== état du domaine : 23:37 ===
+Profil : expert, ski, pistes jusqu'aux noires, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 2
+
+Destination (point, piste, remontée ou service) : front
+  1. Point Front de neige
+  2. Sanitaires : Sanitaires du front de neige (Front de neige)
+  0. nouvelle saisie
+Votre choix : 1
+Optimiser  1. la durée  2. la distance  3. le nombre de remontées  4. compromis durée / difficulté (EXT-1)  [1] : 1
+Ajouter une étape ou un élément à éviter ? (o/N) : n
+Itinéraire Col des Crêtes -> Point Front de neige (durée)
+  #   Élément                  Type                  Niveau   Longueur      Durée
+  1   Chamois                  piste                 rouge      2,6 km    6,2 min
+  Total : 6,2 min | 2,6 km dont 2,6 km de glisse | 0 remontée(s) | 1 descente(s) | 700 m de dénivelé | niveau max : rouge
+  État du domaine utilisé : 13/12/2026 23:37
+
+=== SnowRide | Borne B2 | Col des Crêtes ===== état du domaine : 23:37 ===
+Profil : expert, ski, pistes jusqu'aux noires, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 2
+
+Destination (point, piste, remontée ou service) : front
+  1. Point Front de neige
+  2. Sanitaires : Sanitaires du front de neige (Front de neige)
+  0. nouvelle saisie
+Votre choix : 1
+Optimiser  1. la durée  2. la distance  3. le nombre de remontées  4. compromis durée / difficulté (EXT-1)  [1] : 4
+Ajouter une étape ou un élément à éviter ? (o/N) : n
+Itinéraires non dominés vers Point Front de neige (durée, difficulté, remontées) :
+  #        Durée Niveau max    Remontées  Éléments
+  1      6,2 min rouge                 0  Chamois
+  2      8,1 min bleue                 0  Les Marmottes → Mélèzes
+Minutes que vous acceptez de perdre pour éviter un niveau de difficulté [3] : 
+Meilleur compromis (3 min par niveau) :
+  #   Élément                  Type                  Niveau   Longueur      Durée
+  1   Les Marmottes            piste                 bleue      2,1 km    4,5 min
+  2   Mélèzes                  piste                 bleue      1,7 km    3,6 min
+  Total : 8,1 min | 3,8 km dont 3,8 km de glisse | 0 remontée(s) | 1 descente(s) | 700 m de dénivelé | niveau max : bleue
+  État du domaine utilisé : 13/12/2026 23:37
+
+=== SnowRide | Borne B2 | Col des Crêtes ===== état du domaine : 23:37 ===
+Profil : expert, ski, pistes jusqu'aux noires, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 0
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.

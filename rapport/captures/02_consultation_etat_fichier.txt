@@ -1,0 +1,111 @@
+SnowRide - chargement du domaine : donnees/les_arolles.txt
+Domaine « Les Arolles » chargé : 4 secteurs, 5 points, 7 pistes, 3 remontées, 4 service(s), 2 borne(s) ; 2 élément(s) fermé(s).
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 1
+Choix de la borne :
+  1. B1 Front de neige
+  2. B2 Col des Crêtes
+  0. Retour
+Votre choix : 1
+
+=== SnowRide | Borne B1 | Front de neige ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 1
+
+Consultation du domaine :
+  1. Pistes ouvertes
+  2. Pistes (avec filtres)
+  3. Remontées
+  4. Fiche d'un élément
+  5. Services (infrastructures)
+  6. Synthèse
+  0. Retour
+Votre choix : 1
+  Chamois            rouge  damée        2,6 km  Les Crêtes             ouvert
+  Les Marmottes      bleue  damée        2,1 km  Les Crêtes             ouvert
+  Edelweiss          verte  damée        1,6 km  Crête du Lac           ouvert
+  Bergerie           bleue  damée        1,4 km  Crête du Lac           ouvert
+  Grand Couloir      noire  bosses       1,5 km  Crête du Lac           ouvert
+  Clairière          verte  damée        1,2 km  Crête du Lac           ouvert
+
+Consultation du domaine :
+  1. Pistes ouvertes
+  2. Pistes (avec filtres)
+  3. Remontées
+  4. Fiche d'un élément
+  5. Services (infrastructures)
+  6. Synthèse
+  0. Retour
+Votre choix : 3
+Afficher aussi les remontées fermées ? (o/N) : o
+  TC de l'Aiguille   télécabine            9,0 min + 4 min d'attente  ouvert
+  TK du Plan         téléski               6,0 min + 0 min d'attente  ouvert
+  TSD du Lac         télésiège débrayable  5,0 min + 0 min d'attente  FERMÉ (panne)
+
+Consultation du domaine :
+  1. Pistes ouvertes
+  2. Pistes (avec filtres)
+  3. Remontées
+  4. Fiche d'un élément
+  5. Services (infrastructures)
+  6. Synthèse
+  0. Retour
+Votre choix : 4
+Nom de la piste, de la remontée ou du service : grand
+  -> Piste Grand Couloir (noire)
+Piste Grand Couloir
+  Niveau : noire | type : bosses
+  Longueur : 1500 m | dénivelé : 380 m
+  De Crête du Lac à Plan du Lac (1 tronçon(s))
+  État : ouvert
+
+Consultation du domaine :
+  1. Pistes ouvertes
+  2. Pistes (avec filtres)
+  3. Remontées
+  4. Fiche d'un élément
+  5. Services (infrastructures)
+  6. Synthèse
+  0. Retour
+Votre choix : 6
+Synthèse à 23:37
+  Pistes ouvertes : 6 / 7 (2 vertes, 2 bleues, 1 rouge, 1 noire)
+  Remontées ouvertes : 2 / 3
+  Longueur des pistes ouvertes : 10,4 km
+
+Consultation du domaine :
+  1. Pistes ouvertes
+  2. Pistes (avec filtres)
+  3. Remontées
+  4. Fiche d'un élément
+  5. Services (infrastructures)
+  6. Synthèse
+  0. Retour
+Votre choix : 0
+
+=== SnowRide | Borne B1 | Front de neige ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 0
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.

@@ -1,0 +1,11 @@
+# Jeu de test E20 / H21 : deux pistes équivalentes (même niveau, même longueur)
+DOMAINE;Égalité
+SECTEUR;S;Unique
+POINT;BAS;Bas;1500;S;O
+POINT;HAUT;Haut;1900;S;N
+REMONTEE;R_UNIQUE;TSD unique;TSD;BAS;HAUT;1200;5;2000;N
+PISTE;P_B;Piste B;BLEUE;DAMEE
+TRONCON;P_B;1;HAUT;BAS;1500
+PISTE;P_A;Piste A;BLEUE;DAMEE
+TRONCON;P_A;1;HAUT;BAS;1500
+BORNE;B1;BAS

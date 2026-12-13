@@ -1,0 +1,49 @@
+# SnowRide - domaine fictif "Les Arolles" (jeu de test principal)
+# Une ligne = un objet. Champs séparés par ';'. Lignes vides et commentaires (#) ignorés.
+DOMAINE;Les Arolles
+
+# SECTEUR;identifiant;nom
+SECTEUR;STATION;Station
+SECTEUR;CRETES;Les Crêtes
+SECTEUR;LAC;Plan du Lac
+SECTEUR;CRETE_LAC;Crête du Lac
+
+# POINT;identifiant;nom;altitude_m;secteur;front_de_neige(O/N)
+POINT;FN;Front de neige;1650;STATION;O
+POINT;CC;Col des Crêtes;2350;CRETES;N
+POINT;PL;Plan du Lac;1900;LAC;N
+POINT;CL;Crête du Lac;2280;CRETE_LAC;N
+POINT;BG;La Bergerie;2050;CRETE_LAC;N
+
+# REMONTEE;identifiant;nom;type;gare_aval;gare_amont;longueur_m;duree_montee_min;debit_pers_h;descente_autorisee(O/N)
+REMONTEE;R_AIGUILLE;TC de l'Aiguille;TELECABINE;FN;CC;2400;9;1800;O
+REMONTEE;R_PLAN;TK du Plan;TELESKI;FN;PL;1100;6;900;N
+REMONTEE;R_LAC;TSD du Lac;TSD;PL;CL;1300;5;2400;N
+
+# PISTE;identifiant;nom;niveau;type
+PISTE;P_CHAMOIS;Chamois;ROUGE;DAMEE
+PISTE;P_MARMOTTES;Les Marmottes;BLEUE;DAMEE
+PISTE;P_MELEZES;Mélèzes;BLEUE;DAMEE
+PISTE;P_EDELWEISS;Edelweiss;VERTE;DAMEE
+PISTE;P_BERGERIE;Bergerie;BLEUE;DAMEE
+PISTE;P_COULOIR;Grand Couloir;NOIRE;BOSSES
+PISTE;P_CLAIRIERE;Clairière;VERTE;DAMEE
+
+# TRONCON;piste;rang;origine;extremite;longueur_m
+TRONCON;P_CHAMOIS;1;CC;FN;2600
+TRONCON;P_MARMOTTES;1;CC;PL;2100
+TRONCON;P_MELEZES;1;PL;FN;1700
+TRONCON;P_EDELWEISS;1;CL;BG;1600
+TRONCON;P_BERGERIE;1;CL;BG;-1400
+TRONCON;P_COULOIR;1;CL;PL;1500
+TRONCON;P_CLAIRIERE;1;BG;PL;1200
+
+# INFRA;identifiant;nom;type;point
+INFRA;I_BERGERIE;Restaurant La Bergerie;RESTAURANT;BG
+INFRA;I_SANITAIRES_FN;Sanitaires du front de neige;SANITAIRES;FN
+INFRA;I_HORS_SAC_PL;Salle hors-sac du Plan;SALLE_HORS_SAC;PL
+INFRA;I_SECOURS_CC;Poste de secours des Crêtes;POSTE_SECOURS;CC
+
+# BORNE;identifiant;point
+BORNE;B1;FN
+BORNE;B2;CC

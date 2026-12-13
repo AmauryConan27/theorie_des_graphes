@@ -1,0 +1,172 @@
+$ java snowride.Main donnees/les_arolles.txt
+SnowRide - chargement du domaine : donnees/les_arolles.txt
+Domaine « Les Arolles » chargé : 4 secteurs, 5 points, 7 pistes, 3 remontées, 4 service(s), 2 borne(s) ; aucun élément fermé.
+
+$ java snowride.Main donnees/cas_limites.txt
+SnowRide - chargement du domaine : donnees/cas_limites.txt
+Domaine « Cas limites » chargé : 3 secteurs, 6 points, 4 pistes, 3 remontées, 1 service(s), 2 borne(s) ; aucun élément fermé.
+  Avertissement E07 - cas_limites.txt, ligne 26 : Liaison des fronts monte de 1 480 à 1 500 m (faux plat ou erreur de saisie ?)
+  Avertissement E08 - cas_limites.txt : Refuge isolé inaccessible depuis le front de neige et sans sortie alors que tout est ouvert
+
+$ java snowride.Main donnees/meribel_chaudanne.txt
+SnowRide - chargement du domaine : donnees/meribel_chaudanne.txt
+Domaine « Méribel – secteur Chaudanne, Saulire, Tougnète » chargé : 3 secteurs, 41 points, 26 pistes, 8 remontées, 0 service(s), 1 borne(s) ; aucun élément fermé.
+  Avertissement E07 - meribel_chaudanne.txt, ligne 101 : Biche monte de 2 076 à 2 077 m (faux plat ou erreur de saisie ?)
+
+$ java snowride.Main donnees/grand_domaine.txt
+SnowRide - chargement du domaine : donnees/grand_domaine.txt
+Domaine « Grand domaine généré » chargé : 5 secteurs, 200 points, 201 pistes, 25 remontées, 15 service(s), 2 borne(s) ; aucun élément fermé.
+
+$ java snowride.Main donnees/erreurs/err_E02_ligne_mal_formee.txt      (puis 0 : quitter)
+SnowRide - chargement du domaine : donnees/erreurs/err_E02_ligne_mal_formee.txt
+Chargement refusé :
+  ERREUR E02 - err_E02_ligne_mal_formee.txt, ligne 14 : altitude non numérique : « mille neuf cents » ; format attendu : POINT;identifiant;nom;altitude_m;secteur;front_de_neige(O/N)
+Domaines disponibles dans donnees/erreurs :
+  1. err_E02_ligne_mal_formee.txt  (Les Arolles)
+  2. err_E03_identifiant_double.txt  (Les Arolles)
+  3. err_E04_reference_inconnue.txt  (Les Arolles)
+  4. err_E05_longueur_negative.txt  (Les Arolles)
+  5. err_E06_gare_amont_basse.txt  (Les Arolles)
+  0. Quitter le programme
+Votre choix (numéro, ou chemin d'un autre fichier) : Au revoir.
+
+$ java snowride.Main donnees/erreurs/err_E03_identifiant_double.txt      (puis 0 : quitter)
+SnowRide - chargement du domaine : donnees/erreurs/err_E03_identifiant_double.txt
+Chargement refusé :
+  ERREUR E03 - err_E03_identifiant_double.txt, ligne 50 : identifiant en double : point CC (lignes 13 et 50)
+Domaines disponibles dans donnees/erreurs :
+  1. err_E02_ligne_mal_formee.txt  (Les Arolles)
+  2. err_E03_identifiant_double.txt  (Les Arolles)
+  3. err_E04_reference_inconnue.txt  (Les Arolles)
+  4. err_E05_longueur_negative.txt  (Les Arolles)
+  5. err_E06_gare_amont_basse.txt  (Les Arolles)
+  0. Quitter le programme
+Votre choix (numéro, ou chemin d'un autre fichier) : Au revoir.
+
+$ java snowride.Main donnees/erreurs/err_E04_reference_inconnue.txt      (puis 0 : quitter)
+SnowRide - chargement du domaine : donnees/erreurs/err_E04_reference_inconnue.txt
+Chargement refusé :
+  ERREUR E04 - err_E04_reference_inconnue.txt, ligne 39 : point XX inconnu (référence citée par la ligne TRONCON)
+Domaines disponibles dans donnees/erreurs :
+  1. err_E02_ligne_mal_formee.txt  (Les Arolles)
+  2. err_E03_identifiant_double.txt  (Les Arolles)
+  3. err_E04_reference_inconnue.txt  (Les Arolles)
+  4. err_E05_longueur_negative.txt  (Les Arolles)
+  5. err_E06_gare_amont_basse.txt  (Les Arolles)
+  0. Quitter le programme
+Votre choix (numéro, ou chemin d'un autre fichier) : Au revoir.
+
+$ java snowride.Main donnees/erreurs/err_E05_longueur_negative.txt      (puis 0 : quitter)
+SnowRide - chargement du domaine : donnees/erreurs/err_E05_longueur_negative.txt
+Chargement refusé :
+  ERREUR E05 - err_E05_longueur_negative.txt, ligne 37 : longueur nulle ou négative : -1 400 m
+Domaines disponibles dans donnees/erreurs :
+  1. err_E02_ligne_mal_formee.txt  (Les Arolles)
+  2. err_E03_identifiant_double.txt  (Les Arolles)
+  3. err_E04_reference_inconnue.txt  (Les Arolles)
+  4. err_E05_longueur_negative.txt  (Les Arolles)
+  5. err_E06_gare_amont_basse.txt  (Les Arolles)
+  0. Quitter le programme
+Votre choix (numéro, ou chemin d'un autre fichier) : Au revoir.
+
+$ java snowride.Main donnees/erreurs/err_E06_gare_amont_basse.txt      (puis 0 : quitter)
+SnowRide - chargement du domaine : donnees/erreurs/err_E06_gare_amont_basse.txt
+Chargement refusé :
+  ERREUR E06 - err_E06_gare_amont_basse.txt, ligne 20 : TK du Plan : gare amont Front de neige (1 650 m) plus basse que la gare aval Plan du Lac (1 900 m)
+Domaines disponibles dans donnees/erreurs :
+  1. err_E02_ligne_mal_formee.txt  (Les Arolles)
+  2. err_E03_identifiant_double.txt  (Les Arolles)
+  3. err_E04_reference_inconnue.txt  (Les Arolles)
+  4. err_E05_longueur_negative.txt  (Les Arolles)
+  5. err_E06_gare_amont_basse.txt  (Les Arolles)
+  0. Quitter le programme
+Votre choix (numéro, ou chemin d'un autre fichier) : Au revoir.
+
+$ java snowride.Main donnees/absent.txt --echo      (R-01 ; puis choix 4 dans la liste, puis 0)
+SnowRide - chargement du domaine : donnees/absent.txt
+Chargement refusé :
+  ERREUR E01 - absent.txt : fichier absent ou illisible : <dossier temporaire>/donnees/absent.txt
+Domaines disponibles dans donnees :
+  1. cas_limites.txt  (Cas limites)
+  2. egalite.txt  (Égalité)
+  3. grand_domaine.txt  (Grand domaine généré)
+  4. les_arolles.txt  (Les Arolles)
+  5. meribel_chaudanne.txt  (Méribel – secteur Chaudanne, Saulire, Tougnète)
+  0. Quitter le programme
+Votre choix (numéro, ou chemin d'un autre fichier) : 4
+Domaine « Les Arolles » chargé : 4 secteurs, 5 points, 7 pistes, 3 remontées, 4 service(s), 2 borne(s) ; aucun élément fermé.
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.
+
+$ cp donnees/erreurs/err_E09_etat_element_inconnu.txt donnees/etat_les_arolles.txt
+$ java snowride.Main donnees/les_arolles.txt   (puis borne B1, remontées, toutes)
+SnowRide - chargement du domaine : donnees/les_arolles.txt
+Domaine « Les Arolles » chargé : 4 secteurs, 5 points, 7 pistes, 3 remontées, 4 service(s), 2 borne(s) ; 2 élément(s) fermé(s).
+  Avertissement E09 - etat_les_arolles.txt, ligne 6 : ligne ignorée : élément inconnu du domaine : R_FANTOME
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 1
+Choix de la borne :
+  1. B1 Front de neige
+  2. B2 Col des Crêtes
+  0. Retour
+Votre choix : 1
+
+=== SnowRide | Borne B1 | Front de neige ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 1
+
+Consultation du domaine :
+  1. Pistes ouvertes
+  2. Pistes (avec filtres)
+  3. Remontées
+  4. Fiche d'un élément
+  5. Services (infrastructures)
+  6. Synthèse
+  0. Retour
+Votre choix : 3
+Afficher aussi les remontées fermées ? (o/N) : o
+  TC de l'Aiguille   télécabine            9,0 min + 4 min d'attente  ouvert
+  TK du Plan         téléski               6,0 min + 0 min d'attente  ouvert
+  TSD du Lac         télésiège débrayable  5,0 min + 0 min d'attente  FERMÉ (panne)
+
+Consultation du domaine :
+  1. Pistes ouvertes
+  2. Pistes (avec filtres)
+  3. Remontées
+  4. Fiche d'un élément
+  5. Services (infrastructures)
+  6. Synthèse
+  0. Retour
+Votre choix : 0
+
+=== SnowRide | Borne B1 | Front de neige ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 0
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.

@@ -1,0 +1,168 @@
+SnowRide - chargement du domaine : donnees/les_arolles.txt
+Domaine « Les Arolles » chargé : 4 secteurs, 5 points, 7 pistes, 3 remontées, 4 service(s), 2 borne(s) ; aucun élément fermé.
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 2
+Identifiant : gest.pistes
+Mot de passe : *********
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 8
+
+Capacité et goulots :
+  1. Analyser la situation actuelle (CU14)
+  2. Simuler une stratégie d'amélioration (CU15)
+  0. Retour
+Votre choix : 1
+Capacité actuelle
+  Point                           Débit max  Goulots (coupe minimale)
+  Col des Crêtes                  1 800 p/h  TC de l'Aiguille
+  Plan du Lac                     2 700 p/h  TC de l'Aiguille, TK du Plan
+  Crête du Lac                    2 400 p/h  TSD du Lac
+  La Bergerie                     2 400 p/h  TSD du Lac
+  Par secteur :
+    Station                        illimité
+    Les Crêtes                    1 800 p/h
+    Plan du Lac                   2 700 p/h
+    Crête du Lac                  2 400 p/h
+  Criticité (nombre de points limités par la remontée) :
+    TC de l'Aiguille           2
+    TSD du Lac                 2
+    TK du Plan                 1
+
+Capacité et goulots :
+  1. Analyser la situation actuelle (CU14)
+  2. Simuler une stratégie d'amélioration (CU15)
+  0. Retour
+Votre choix : 2
+Remontée à améliorer (vide pour lancer) : tsd
+  -> Remontée TSD du Lac (télésiège débrayable)
+Débit actuel : 2 400 p/h
+  1. Augmenter le débit ou remplacer l'appareil
+  2. Doubler (second appareil sur le même trajet)
+  0. Annuler
+Votre choix : 1
+Nouveau débit (p/h) : 3000
+Remontée à améliorer (vide pour lancer) : 
+Capacité avec le scénario « TSD du Lac à 3000 p/h »
+  Point                           Débit max  Goulots (coupe minimale)
+  Col des Crêtes                  1 800 p/h  TC de l'Aiguille
+  Plan du Lac                     2 700 p/h  TC de l'Aiguille, TK du Plan
+  Crête du Lac                    2 700 p/h  TC de l'Aiguille, TK du Plan
+  La Bergerie                     2 700 p/h  TC de l'Aiguille, TK du Plan
+  Par secteur :
+    Station                        illimité
+    Les Crêtes                    1 800 p/h
+    Plan du Lac                   2 700 p/h
+    Crête du Lac                  2 700 p/h
+  Criticité (nombre de points limités par la remontée) :
+    TC de l'Aiguille           4
+    TK du Plan                 3
+    TSD du Lac                 0
+Comparaison avec la situation actuelle :
+  Crête du Lac                    2 400 p/h -> 2 700 p/h
+  La Bergerie                     2 400 p/h -> 2 700 p/h
+
+Capacité et goulots :
+  1. Analyser la situation actuelle (CU14)
+  2. Simuler une stratégie d'amélioration (CU15)
+  0. Retour
+Votre choix : 2
+Remontée à améliorer (vide pour lancer) : tk
+  -> Remontée TK du Plan (téléski)
+Débit actuel : 900 p/h
+  1. Augmenter le débit ou remplacer l'appareil
+  2. Doubler (second appareil sur le même trajet)
+  0. Annuler
+Votre choix : 1
+Nouveau débit (p/h) : 1800
+Remontée à améliorer (vide pour lancer) : 
+Capacité avec le scénario « TK du Plan à 1800 p/h »
+  Point                           Débit max  Goulots (coupe minimale)
+  Col des Crêtes                  1 800 p/h  TC de l'Aiguille
+  Plan du Lac                     3 600 p/h  TC de l'Aiguille, TK du Plan
+  Crête du Lac                    2 400 p/h  TSD du Lac
+  La Bergerie                     2 400 p/h  TSD du Lac
+  Par secteur :
+    Station                        illimité
+    Les Crêtes                    1 800 p/h
+    Plan du Lac                   3 600 p/h
+    Crête du Lac                  2 400 p/h
+  Criticité (nombre de points limités par la remontée) :
+    TC de l'Aiguille           2
+    TSD du Lac                 2
+    TK du Plan                 1
+Comparaison avec la situation actuelle :
+  Plan du Lac                     2 700 p/h -> 3 600 p/h
+
+Capacité et goulots :
+  1. Analyser la situation actuelle (CU14)
+  2. Simuler une stratégie d'amélioration (CU15)
+  0. Retour
+Votre choix : 2
+Remontée à améliorer (vide pour lancer) : tsd
+  -> Remontée TSD du Lac (télésiège débrayable)
+Débit actuel : 2 400 p/h
+  1. Augmenter le débit ou remplacer l'appareil
+  2. Doubler (second appareil sur le même trajet)
+  0. Annuler
+Votre choix : 2
+Débit du second appareil (p/h) : 2400
+Remontée à améliorer (vide pour lancer) : 
+Capacité avec le scénario « TSD du Lac doublé (+2400 p/h) »
+  Point                           Débit max  Goulots (coupe minimale)
+  Col des Crêtes                  1 800 p/h  TC de l'Aiguille
+  Plan du Lac                     2 700 p/h  TC de l'Aiguille, TK du Plan
+  Crête du Lac                    2 700 p/h  TC de l'Aiguille, TK du Plan
+  La Bergerie                     2 700 p/h  TC de l'Aiguille, TK du Plan
+  Par secteur :
+    Station                        illimité
+    Les Crêtes                    1 800 p/h
+    Plan du Lac                   2 700 p/h
+    Crête du Lac                  2 700 p/h
+  Criticité (nombre de points limités par la remontée) :
+    TC de l'Aiguille           4
+    TK du Plan                 3
+    TSD du Lac                 0
+Comparaison avec la situation actuelle :
+  Crête du Lac                    2 400 p/h -> 2 700 p/h
+  La Bergerie                     2 400 p/h -> 2 700 p/h
+
+Capacité et goulots :
+  1. Analyser la situation actuelle (CU14)
+  2. Simuler une stratégie d'amélioration (CU15)
+  0. Retour
+Votre choix : 0
+
+=== SnowRide | Poste de gestion | connecté : gest.pistes | domaine : Les Arolles ===
+  1. Consulter le domaine (éléments ouverts et fermés)
+  2. Ouvrir ou fermer une piste
+  3. Ouvrir ou fermer une remontée (ou saisir l'attente)
+  4. Mettre à jour une infrastructure
+  5. Analyser l'accessibilité
+  6. Simuler une fermeture
+  7. Charger un autre domaine
+  8. Capacité et goulots (CU14, CU15)
+  9. Journal des changements d'état
+  0. Se déconnecter
+Votre choix : 0
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.

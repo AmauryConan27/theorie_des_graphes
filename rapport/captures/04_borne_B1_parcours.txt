@@ -1,0 +1,182 @@
+SnowRide - chargement du domaine : donnees/les_arolles.txt
+Domaine « Les Arolles » chargé : 4 secteurs, 5 points, 7 pistes, 3 remontées, 4 service(s), 2 borne(s) ; aucun élément fermé.
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 1
+Choix de la borne :
+  1. B1 Front de neige
+  2. B2 Col des Crêtes
+  0. Retour
+Votre choix : 1
+
+=== SnowRide | Borne B1 | Front de neige ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 3
+
+Durée disponible en minutes : 60
+Objectif  1. nombre de descentes  2. distance skiée  3. dénivelé descendu  [1] : 1
+Fin  1. retour au départ  2. point imposé  3. fin libre  [1] : 1
+Pistes variées (ne pas refaire une piste) ? (o/N) : n
+Parcours de glisse depuis Front de neige en 60 min au plus :
+  #   Élément                  Type                  Niveau   Longueur      Durée
+  1   TK du Plan               téléski               -          1,1 km    6,0 min
+  2   Mélèzes                  piste                 bleue      1,7 km    6,8 min
+  3   TK du Plan               téléski               -          1,1 km    6,0 min
+  4   Mélèzes                  piste                 bleue      1,7 km    6,8 min
+  5   TK du Plan               téléski               -          1,1 km    6,0 min
+  6   Mélèzes                  piste                 bleue      1,7 km    6,8 min
+  7   TK du Plan               téléski               -          1,1 km    6,0 min
+  8   Mélèzes                  piste                 bleue      1,7 km    6,8 min
+  Total : 51,2 min | 11,2 km dont 6,8 km de glisse | 4 remontée(s) | 4 descente(s) | 1000 m de dénivelé | niveau max : bleue
+  Objectif : nombre de descentes = 4 | durée planifiée (minutes entières) : 52 min
+  État du domaine utilisé : 13/12/2026 23:37
+
+=== SnowRide | Borne B1 | Front de neige ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 3
+
+Durée disponible en minutes : 60
+Objectif  1. nombre de descentes  2. distance skiée  3. dénivelé descendu  [1] : 1
+Fin  1. retour au départ  2. point imposé  3. fin libre  [1] : 1
+Pistes variées (ne pas refaire une piste) ? (o/N) : o
+Parcours de glisse depuis Front de neige en 60 min au plus :
+  #   Élément                  Type                  Niveau   Longueur      Durée
+  1   TK du Plan               téléski               -          1,1 km    6,0 min
+  2   TSD du Lac               télésiège débrayable  -          1,3 km    5,0 min
+  3   Bergerie                 piste                 bleue      1,4 km    5,6 min
+  4   Clairière                piste                 verte      1,2 km    4,0 min
+  5   Mélèzes                  piste                 bleue      1,7 km    6,8 min
+  Total : 27,4 min | 6,7 km dont 4,3 km de glisse | 2 remontée(s) | 1 descente(s) | 630 m de dénivelé | niveau max : bleue
+  Objectif : nombre de descentes = 1 | durée planifiée (minutes entières) : 28 min
+  État du domaine utilisé : 13/12/2026 23:37
+
+=== SnowRide | Borne B1 | Front de neige ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 3
+
+Durée disponible en minutes : 10
+Objectif  1. nombre de descentes  2. distance skiée  3. dénivelé descendu  [1] : 1
+Fin  1. retour au départ  2. point imposé  3. fin libre  [1] : 1
+Pistes variées (ne pas refaire une piste) ? (o/N) : n
+Aucun parcours possible en 10 min. Durée minimale nécessaire : 13 min.
+
+=== SnowRide | Borne B1 | Front de neige ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 3
+
+Durée disponible en minutes : 0
+Durée refusée : 0 min. Durées acceptées : de 1 à 480 min (8 h).
+Durée disponible en minutes : -5
+Durée refusée : -5 min. Durées acceptées : de 1 à 480 min (8 h).
+Durée disponible en minutes : 500
+Durée refusée : 500 min. Durées acceptées : de 1 à 480 min (8 h).
+Durée disponible en minutes : 30
+Objectif  1. nombre de descentes  2. distance skiée  3. dénivelé descendu  [1] : 1
+Fin  1. retour au départ  2. point imposé  3. fin libre  [1] : 1
+Pistes variées (ne pas refaire une piste) ? (o/N) : n
+Parcours de glisse depuis Front de neige en 30 min au plus :
+  #   Élément                  Type                  Niveau   Longueur      Durée
+  1   TK du Plan               téléski               -          1,1 km    6,0 min
+  2   Mélèzes                  piste                 bleue      1,7 km    6,8 min
+  3   TK du Plan               téléski               -          1,1 km    6,0 min
+  4   Mélèzes                  piste                 bleue      1,7 km    6,8 min
+  Total : 25,6 min | 5,6 km dont 3,4 km de glisse | 2 remontée(s) | 2 descente(s) | 500 m de dénivelé | niveau max : bleue
+  Objectif : nombre de descentes = 2 | durée planifiée (minutes entières) : 26 min
+  État du domaine utilisé : 13/12/2026 23:37
+
+=== SnowRide | Borne B1 | Front de neige ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 3
+
+Durée disponible en minutes : 20
+Objectif  1. nombre de descentes  2. distance skiée  3. dénivelé descendu  [1] : 1
+Fin  1. retour au départ  2. point imposé  3. fin libre  [1] : 3
+Pistes variées (ne pas refaire une piste) ? (o/N) : n
+Parcours de glisse depuis Front de neige en 20 min au plus :
+  #   Élément                  Type                  Niveau   Longueur      Durée
+  1   TK du Plan               téléski               -          1,1 km    6,0 min
+  2   Mélèzes                  piste                 bleue      1,7 km    6,8 min
+  Total : 12,8 min | 2,8 km dont 1,7 km de glisse | 1 remontée(s) | 1 descente(s) | 250 m de dénivelé | niveau max : bleue
+  Objectif : nombre de descentes = 1 | durée planifiée (minutes entières) : 13 min
+  État du domaine utilisé : 13/12/2026 23:37
+
+=== SnowRide | Borne B1 | Front de neige ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 3
+
+Durée disponible en minutes : 60
+Objectif  1. nombre de descentes  2. distance skiée  3. dénivelé descendu  [1] : 2
+Fin  1. retour au départ  2. point imposé  3. fin libre  [1] : 1
+Pistes variées (ne pas refaire une piste) ? (o/N) : n
+Parcours de glisse depuis Front de neige en 60 min au plus :
+  #   Élément                  Type                  Niveau   Longueur      Durée
+  1   TK du Plan               téléski               -          1,1 km    6,0 min
+  2   TSD du Lac               télésiège débrayable  -          1,3 km    5,0 min
+  3   Edelweiss                piste                 verte      1,6 km    5,3 min
+  4   Clairière                piste                 verte      1,2 km    4,0 min
+  5   TSD du Lac               télésiège débrayable  -          1,3 km    5,0 min
+  6   Edelweiss                piste                 verte      1,6 km    5,3 min
+  7   Clairière                piste                 verte      1,2 km    4,0 min
+  8   TSD du Lac               télésiège débrayable  -          1,3 km    5,0 min
+  9   Edelweiss                piste                 verte      1,6 km    5,3 min
+  10  Clairière                piste                 verte      1,2 km    4,0 min
+  11  Mélèzes                  piste                 bleue      1,7 km    6,8 min
+  Total : 55,8 min | 15,1 km dont 10,1 km de glisse | 4 remontée(s) | 3 descente(s) | 1390 m de dénivelé | niveau max : bleue
+  Objectif : distance skiée = 10 100 m | durée planifiée (minutes entières) : 58 min
+  État du domaine utilisé : 13/12/2026 23:37
+
+=== SnowRide | Borne B1 | Front de neige ===== état du domaine : 23:37 ===
+Profil : intermédiaire, ski, pistes jusqu'aux bleues, téléskis acceptés
+  1. Pistes et remontées ouvertes
+  2. Rechercher un itinéraire
+  3. Rechercher un parcours de glisse
+  4. Trouver un service à proximité
+  5. Mon profil (niveau, type de glisse, préférences)
+  0. Quitter la borne
+Votre choix : 0
+
+=== SnowRide | Menu principal | domaine chargé : Les Arolles ===
+  1. Utiliser une borne
+  2. Poste de gestion (identifiant et mot de passe)
+  0. Quitter le programme
+Votre choix : 0
+Au revoir.
